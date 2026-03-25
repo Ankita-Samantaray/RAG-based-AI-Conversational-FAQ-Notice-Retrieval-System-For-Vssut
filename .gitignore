@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Database
+*.db
+*.sqlite
+
+# AI Models (downloaded models)
+backend/models/saved_models/
+
+# FAISS Index
+backend/data/faiss_index*
+
+# Uploads
+backend/data/uploads/
+
+# React
+frontend/chatbot-ui/node_modules/
+frontend/chatbot-ui/build/
+frontend/chatbot-ui/.env.local
+frontend/chatbot-ui/.env.development.local
+frontend/chatbot-ui/.env.test.local
+frontend/chatbot-ui/.env.production.local
+
+# npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Misc
+.ipynb_checkpoints/
+
